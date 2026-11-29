@@ -166,7 +166,7 @@
 
 ```
 Listing 10 differences:
- - [Version] Schema version is different: 26.10-release vs 27.02-rc0~859-gc58ddf551
+ - [Version] Schema version is different: 26.10-release vs 27.02-rc0~878-ge12980ec0
  npol
  - [FileCRC] File CRC changed from 0x4d281077 to 0x79451d1
  sfdp
