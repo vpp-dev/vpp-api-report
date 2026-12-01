@@ -80,7 +80,7 @@
   72 │ mactime               │ 2.0.0   │ c72e296e │ plugins │       2 │        7 │     2 │     3 │         
   73 │ map                   │ 4.2.1   │ d1f7f56c │ plugins │       2 │       32 │     - │    16 │         
   74 │ mdata                 │ 0.1.0   │ 5bd69477 │ plugins │       1 │        2 │     - │     1 │         
-  75 │ memclnt               │ 2.1.0   │ b197c551 │ core    │       - │       28 │     2 │    16 │         
+  75 │ memclnt               │ 2.2.0   │ bb41061e │ core    │       - │       32 │     2 │    18 │         
   76 │ memif                 │ 3.1.0   │ d48ac702 │ plugins │       2 │       14 │     2 │     7 │         
   77 │ mfib_types            │ 1.0.0   │ d2b57aaf │ core    │       2 │        - │     3 │     - │         
   78 │ mpls                  │ 1.1.1   │ df2aeee2 │ core    │       3 │       18 │     3 │     9 │         
@@ -148,7 +148,7 @@
  140 │ vhost_user            │ 4.1.1   │ d49ae8cd │ plugins │       3 │       12 │     - │     6 │         
  141 │ virtio                │ 3.0.0   │ a507d784 │ core    │       3 │        8 │     1 │     4 │         
  142 │ virtio_types          │ 1.0.0   │ 7a70a44e │ core    │       - │        - │     2 │     - │         
- 143 │ vlib                  │ 1.0.0   │ 9a9e84e4 │ core    │       - │       18 │     1 │     9 │         
+ 143 │ vlib                  │ 1.0.0   │ 54818827 │ core    │       - │       18 │     2 │     9 │         
  144 │ vmxnet3               │ 1.2.0   │ 609454ea │ plugins │       2 │        8 │     2 │     4 │         
  145 │ vpe                   │ 1.7.0   │ bbfa7484 │ core    │       1 │        6 │     - │     3 │         
  146 │ vpe_types             │ 1.0.0   │ 5f754a1c │ core    │       - │        - │     4 │     - │         
@@ -165,8 +165,16 @@
 <summary><h2>Changes since latest VPP release</h2></summary>
 
 ```
-Listing 12 differences:
- - [Version] Schema version is different: 26.10-release vs 27.02-rc0~906-gb37d06953
+Listing 21 differences:
+ - [Version] Schema version is different: 26.10-release vs 27.02-rc0~964-g0228fb8b6
+ memclnt
+ - [FileVersion] File version changed from 2.1.0 to 2.2.0
+ - [FileCRC] File CRC changed from 0xb197c551 to 0xbb41061e
+ - [FileContentsChanged] Number of Messages has increased from 28 to 32
+ - [MessageAdded] Message added: get_api_msg_list_reply
+ - [MessageAdded] Message added: get_api_msg_json_reply
+ - [MessageAdded] Message added: get_api_msg_json
+ - [MessageAdded] Message added: get_api_msg_list
  npol
  - [FileCRC] File CRC changed from 0x4d281077 to 0x79451d1
  pnat
@@ -177,10 +185,13 @@ Listing 12 differences:
  - [FileCRC] File CRC changed from 0x1c2fb3d9 to 0x68f7426c
  - [FileContentsChanged] Number of Messages has increased from 20 to 24
  - [FileContentsChanged] Number of Types has increased from 10 to 11
- - [MessageAdded] Message added: sfdp_kill_session_batch_reply
  - [MessageAdded] Message added: sfdp_status_reply
- - [MessageAdded] Message added: sfdp_status
+ - [MessageAdded] Message added: sfdp_kill_session_batch_reply
  - [MessageAdded] Message added: sfdp_kill_session_batch
+ - [MessageAdded] Message added: sfdp_status
+ vlib
+ - [FileCRC] File CRC changed from 0x9a9e84e4 to 0x54818827
+ - [FileContentsChanged] Number of Enums has increased from 0 to 1
 ```
 
 </details>
