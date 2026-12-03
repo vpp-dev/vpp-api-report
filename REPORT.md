@@ -15,7 +15,7 @@
    7 │ arp                   │ 1.0.0   │ b57796ae │ core    │       3 │        8 │     1 │     4 │         
    8 │ arping                │ 1.0.0   │ 8b2c8f39 │ plugins │       3 │        4 │     - │     2 │         
    9 │ auto_sdl              │ 1.0.0   │ 434063e5 │ plugins │       - │        2 │     - │     1 │         
-  10 │ bfd                   │ 2.0.0   │ 23f9c6f3 │ core    │       2 │       37 │     1 │    18 │         
+  10 │ bfd                   │ 2.0.0   │ 23f9c6f3 │ plugins │       2 │       37 │     1 │    18 │         
   11 │ bier                  │ 1.2.1   │ 8d1cd497 │ core    │       2 │       22 │     2 │    11 │         
   12 │ bond                  │ 2.1.0   │ a03f5330 │ core    │       2 │       24 │     2 │    12 │         
   13 │ bpf_trace_filter      │ 0.1.0   │ b682a79a │ plugins │       - │        4 │     - │     2 │         
@@ -165,16 +165,18 @@
 <summary><h2>Changes since latest VPP release</h2></summary>
 
 ```
-Listing 21 differences:
- - [Version] Schema version is different: 26.10-release vs 27.02-rc0~964-g0228fb8b6
+Listing 22 differences:
+ - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1034-g2bb22866c
+ bfd
+ - [FileMoved] File moved from core/bfd.api.json to plugins/bfd.api.json
  memclnt
  - [FileVersion] File version changed from 2.1.0 to 2.2.0
  - [FileCRC] File CRC changed from 0xb197c551 to 0xbb41061e
  - [FileContentsChanged] Number of Messages has increased from 28 to 32
- - [MessageAdded] Message added: get_api_msg_list_reply
- - [MessageAdded] Message added: get_api_msg_json_reply
- - [MessageAdded] Message added: get_api_msg_json
  - [MessageAdded] Message added: get_api_msg_list
+ - [MessageAdded] Message added: get_api_msg_list_reply
+ - [MessageAdded] Message added: get_api_msg_json
+ - [MessageAdded] Message added: get_api_msg_json_reply
  npol
  - [FileCRC] File CRC changed from 0x4d281077 to 0x79451d1
  pnat
@@ -185,10 +187,10 @@ Listing 21 differences:
  - [FileCRC] File CRC changed from 0x1c2fb3d9 to 0x68f7426c
  - [FileContentsChanged] Number of Messages has increased from 20 to 24
  - [FileContentsChanged] Number of Types has increased from 10 to 11
- - [MessageAdded] Message added: sfdp_status_reply
+ - [MessageAdded] Message added: sfdp_status
  - [MessageAdded] Message added: sfdp_kill_session_batch_reply
  - [MessageAdded] Message added: sfdp_kill_session_batch
- - [MessageAdded] Message added: sfdp_status
+ - [MessageAdded] Message added: sfdp_status_reply
  vlib
  - [FileCRC] File CRC changed from 0x9a9e84e4 to 0x54818827
  - [FileContentsChanged] Number of Enums has increased from 0 to 1
