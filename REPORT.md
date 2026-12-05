@@ -166,7 +166,7 @@
 
 ```
 Listing 30 differences:
- - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1099-gdd528ee79
+ - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1191-gbd51f26b9
  bfd
  - [FileMoved] File moved from core/bfd.api.json to plugins/bfd.api.json
  lb
@@ -184,9 +184,9 @@ Listing 30 differences:
  - [FileCRC] File CRC changed from 0xb197c551 to 0xbb41061e
  - [FileContentsChanged] Number of Messages has increased from 28 to 32
  - [MessageAdded] Message added: get_api_msg_list
+ - [MessageAdded] Message added: get_api_msg_json
  - [MessageAdded] Message added: get_api_msg_list_reply
  - [MessageAdded] Message added: get_api_msg_json_reply
- - [MessageAdded] Message added: get_api_msg_json
  npol
  - [FileCRC] File CRC changed from 0x4d281077 to 0x79451d1
  pnat
@@ -197,10 +197,10 @@ Listing 30 differences:
  - [FileCRC] File CRC changed from 0x1c2fb3d9 to 0x68f7426c
  - [FileContentsChanged] Number of Messages has increased from 20 to 24
  - [FileContentsChanged] Number of Types has increased from 10 to 11
+ - [MessageAdded] Message added: sfdp_kill_session_batch_reply
  - [MessageAdded] Message added: sfdp_status_reply
  - [MessageAdded] Message added: sfdp_kill_session_batch
  - [MessageAdded] Message added: sfdp_status
- - [MessageAdded] Message added: sfdp_kill_session_batch_reply
  vlib
  - [FileCRC] File CRC changed from 0x9a9e84e4 to 0x54818827
  - [FileContentsChanged] Number of Enums has increased from 0 to 1
