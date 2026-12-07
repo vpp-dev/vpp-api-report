@@ -98,11 +98,11 @@
   90 │ nsim                  │ 2.2.1   │ 3b179b8f │ plugins │       1 │        8 │     - │     4 │         
   91 │ oddbuf                │ 0.1.0   │ 3a1a2c50 │ plugins │       1 │        2 │     - │     1 │         
   92 │ one                   │ 2.0.0   │ 9f64600e │ plugins │       4 │      108 │     5 │    54 │         
-  93 │ p2p_ethernet          │ 1.0.0   │ 3cfe55da │ core    │       2 │        4 │     - │     2 │         
+  93 │ p2p_ethernet          │ 1.0.0   │ 3cfe55da │ plugins │       2 │        4 │     - │     2 │         
   94 │ pci_types             │ 1.0.0   │ 5d418665 │ core    │       - │        - │     1 │     - │         
   95 │ pg                    │ 2.1.0   │ eae14b90 │ core    │       1 │       14 │     2 │     7 │         
   96 │ ping                  │ 0.1.0   │ 5b568e46 │ plugins │       2 │        3 │     - │     1 │         
-  97 │ pipe                  │ 1.0.1   │ c159134a │ core    │       1 │        6 │     - │     3 │         
+  97 │ pipe                  │ 1.0.1   │ c159134a │ plugins │       1 │        6 │     - │     3 │         
   98 │ pnat                  │ 0.1.1   │ 54bc8e17 │ plugins │       2 │       18 │     4 │     8 │         
   99 │ policer               │ 3.0.0   │ 5b7970e4 │ plugins │       2 │       27 │     - │    14 │         
  100 │ policer_types         │ 1.0.0   │ 5838c08b │ plugins │       - │        - │     6 │     - │         
@@ -165,8 +165,8 @@
 <summary><h2>Changes since latest VPP release</h2></summary>
 
 ```
-Listing 30 differences:
- - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1230-g5329f7568
+Listing 32 differences:
+ - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1264-g8ecf097db
  bfd
  - [FileMoved] File moved from core/bfd.api.json to plugins/bfd.api.json
  lb
@@ -174,8 +174,8 @@ Listing 30 differences:
  - [FileCRC] File CRC changed from 0xac602d7b to 0xee873468
  - [FileContentsChanged] Number of Messages has increased from 26 to 28
  - [FileContentsChanged] Number of Enums has increased from 17 to 18
- - [MessageAdded] Message added: lb_add_del_vip_v3
  - [MessageAdded] Message added: lb_add_del_vip_v3_reply
+ - [MessageAdded] Message added: lb_add_del_vip_v3
  lb_types
  - [FileCRC] File CRC changed from 0xba19340c to 0xa59f305c
  - [FileContentsChanged] Number of Enums has increased from 10 to 11
@@ -183,12 +183,16 @@ Listing 30 differences:
  - [FileVersion] File version changed from 2.1.0 to 2.2.0
  - [FileCRC] File CRC changed from 0xb197c551 to 0xbb41061e
  - [FileContentsChanged] Number of Messages has increased from 28 to 32
+ - [MessageAdded] Message added: get_api_msg_list
  - [MessageAdded] Message added: get_api_msg_list_reply
  - [MessageAdded] Message added: get_api_msg_json_reply
- - [MessageAdded] Message added: get_api_msg_list
  - [MessageAdded] Message added: get_api_msg_json
  npol
  - [FileCRC] File CRC changed from 0x4d281077 to 0x79451d1
+ p2p_ethernet
+ - [FileMoved] File moved from core/p2p_ethernet.api.json to plugins/p2p_ethernet.api.json
+ pipe
+ - [FileMoved] File moved from core/pipe.api.json to plugins/pipe.api.json
  pnat
  - [FileContentsChanged] Number of Enums has decreased from 14 to 13
  - [FileContentsChanged] Number of Enumflags has increased from 0 to 1
@@ -197,10 +201,10 @@ Listing 30 differences:
  - [FileCRC] File CRC changed from 0x1c2fb3d9 to 0x68f7426c
  - [FileContentsChanged] Number of Messages has increased from 20 to 24
  - [FileContentsChanged] Number of Types has increased from 10 to 11
- - [MessageAdded] Message added: sfdp_kill_session_batch
- - [MessageAdded] Message added: sfdp_kill_session_batch_reply
  - [MessageAdded] Message added: sfdp_status
  - [MessageAdded] Message added: sfdp_status_reply
+ - [MessageAdded] Message added: sfdp_kill_session_batch
+ - [MessageAdded] Message added: sfdp_kill_session_batch_reply
  vlib
  - [FileCRC] File CRC changed from 0x9a9e84e4 to 0x54818827
  - [FileContentsChanged] Number of Enums has increased from 0 to 1
