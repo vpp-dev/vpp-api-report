@@ -117,8 +117,8 @@
  109 │ sasc                  │ 0.0.0   │ 0        │ plugins │       - │        - │     - │     - │         
  110 │ selog                 │ 0.0.0   │ 58ce3561 │ plugins │       - │       10 │     - │     5 │         
  111 │ session               │ 4.0.3   │ 85f82b54 │ core    │       2 │       40 │     5 │    20 │         
- 112 │ sfdp                  │ 1.0.2   │ 68f7426c │ core    │       2 │       24 │     1 │    12 │         
- 113 │ sfdp_types            │ 1.0.0   │ 2cd47f8b │ core    │       1 │        - │     6 │     - │         
+ 112 │ sfdp                  │ 1.1.0   │ 83088815 │ core    │       2 │       32 │     1 │    16 │         
+ 113 │ sfdp_types            │ 1.0.0   │ 7f073ce3 │ core    │       1 │        - │     8 │     - │         
  114 │ sflow                 │ 0.1.0   │ 273ad146 │ plugins │       1 │       24 │     - │    12 │         
  115 │ snort                 │ 1.1.0   │ 9826183c │ plugins │       2 │       41 │     2 │    17 │         
  116 │ span                  │ 2.0.0   │ 34ee02b  │ core    │       1 │        4 │     1 │     2 │         
@@ -133,7 +133,7 @@
  125 │ syslog                │ 1.0.0   │ 5ad12a74 │ core    │       1 │        8 │     1 │     4 │         
  126 │ tapv2                 │ 4.0.0   │ c2f80dc7 │ plugins │       3 │        8 │     1 │     4 │         
  127 │ tcp                   │ 2.0.0   │ 93d07485 │ core    │       1 │        2 │     - │     1 │         
- 128 │ tcp_check             │ 0.0.1   │ 327f4d77 │ plugins │       2 │        2 │     1 │     1 │         
+ 128 │ tcp_check             │ 0.0.1   │ 23a387df │ plugins │       2 │        2 │     1 │     1 │         
  129 │ teib                  │ 1.0.0   │ 14ded985 │ core    │       2 │        4 │     1 │     2 │         
  130 │ tls_openssl           │ 2.0.0   │ 7386fbcd │ plugins │       - │        2 │     - │     1 │         
  131 │ tm                    │ 0.1.0   │ ec96e6f1 │ core    │       - │       26 │     - │    13 │         
@@ -165,8 +165,8 @@
 <summary><h2>Changes since latest VPP release</h2></summary>
 
 ```
-Listing 32 differences:
- - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1264-g8ecf097db
+Listing 51 differences:
+ - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1325-gf70b20de1
  bfd
  - [FileMoved] File moved from core/bfd.api.json to plugins/bfd.api.json
  lb
@@ -185,8 +185,8 @@ Listing 32 differences:
  - [FileContentsChanged] Number of Messages has increased from 28 to 32
  - [MessageAdded] Message added: get_api_msg_list
  - [MessageAdded] Message added: get_api_msg_list_reply
- - [MessageAdded] Message added: get_api_msg_json_reply
  - [MessageAdded] Message added: get_api_msg_json
+ - [MessageAdded] Message added: get_api_msg_json_reply
  npol
  - [FileCRC] File CRC changed from 0x4d281077 to 0x79451d1
  p2p_ethernet
@@ -197,14 +197,35 @@ Listing 32 differences:
  - [FileContentsChanged] Number of Enums has decreased from 14 to 13
  - [FileContentsChanged] Number of Enumflags has increased from 0 to 1
  sfdp
- - [FileVersion] File version changed from 1.0.0 to 1.0.2
- - [FileCRC] File CRC changed from 0x1c2fb3d9 to 0x68f7426c
- - [FileContentsChanged] Number of Messages has increased from 20 to 24
- - [FileContentsChanged] Number of Types has increased from 10 to 11
+ - [FileVersion] File version changed from 1.0.0 to 1.1.0
+ - [FileCRC] File CRC changed from 0x1c2fb3d9 to 0x83088815
+ - [FileContentsChanged] Number of Messages has increased from 20 to 32
+ - [FileContentsChanged] Number of Types has increased from 10 to 12
+ - [FileContentsChanged] Number of Enums has increased from 9 to 10
+ - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: replaced_by="sfdp_set_sp_node_v2"
+ - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: deprecated
+ - [MsgOptionAdded] Message sfdp_set_sp_node added option: replaced_by="sfdp_set_sp_node_v2"
+ - [MsgOptionAdded] Message sfdp_set_sp_node added option: deprecated
  - [MessageAdded] Message added: sfdp_status
+ - [MessageAdded] Message added: sfdp_pre_filter_dump
  - [MessageAdded] Message added: sfdp_status_reply
+ - [MessageAdded] Message added: sfdp_set_sp_node_v2_reply
+ - [MessageAdded] Message added: sfdp_get_pre_filter
+ - [MessageAdded] Message added: sfdp_get_pre_filter_reply
  - [MessageAdded] Message added: sfdp_kill_session_batch
  - [MessageAdded] Message added: sfdp_kill_session_batch_reply
+ - [MessageAdded] Message added: sfdp_pre_filter_details
+ - [MessageAdded] Message added: sfdp_set_pre_filter
+ - [MessageAdded] Message added: sfdp_set_sp_node_v2
+ - [MessageAdded] Message added: sfdp_set_pre_filter_reply
+ sfdp_types
+ - [FileCRC] File CRC changed from 0x2cd47f8b to 0x7f073ce3
+ - [FileContentsChanged] Number of Types has increased from 10 to 11
+ - [FileContentsChanged] Number of Enums has increased from 9 to 10
+ tcp_check
+ - [FileCRC] File CRC changed from 0x327f4d77 to 0x23a387df
+ - [FileContentsChanged] Number of Types has increased from 10 to 11
+ - [FileContentsChanged] Number of Enums has increased from 9 to 10
  vlib
  - [FileCRC] File CRC changed from 0x9a9e84e4 to 0x54818827
  - [FileContentsChanged] Number of Enums has increased from 0 to 1
