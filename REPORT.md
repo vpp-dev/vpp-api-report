@@ -166,7 +166,7 @@
 
 ```
 Listing 51 differences:
- - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1325-gf70b20de1
+ - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1376-g2d707c3b0
  bfd
  - [FileMoved] File moved from core/bfd.api.json to plugins/bfd.api.json
  lb
@@ -174,8 +174,8 @@ Listing 51 differences:
  - [FileCRC] File CRC changed from 0xac602d7b to 0xee873468
  - [FileContentsChanged] Number of Messages has increased from 26 to 28
  - [FileContentsChanged] Number of Enums has increased from 17 to 18
- - [MessageAdded] Message added: lb_add_del_vip_v3_reply
  - [MessageAdded] Message added: lb_add_del_vip_v3
+ - [MessageAdded] Message added: lb_add_del_vip_v3_reply
  lb_types
  - [FileCRC] File CRC changed from 0xba19340c to 0xa59f305c
  - [FileContentsChanged] Number of Enums has increased from 10 to 11
@@ -183,8 +183,8 @@ Listing 51 differences:
  - [FileVersion] File version changed from 2.1.0 to 2.2.0
  - [FileCRC] File CRC changed from 0xb197c551 to 0xbb41061e
  - [FileContentsChanged] Number of Messages has increased from 28 to 32
- - [MessageAdded] Message added: get_api_msg_list
  - [MessageAdded] Message added: get_api_msg_list_reply
+ - [MessageAdded] Message added: get_api_msg_list
  - [MessageAdded] Message added: get_api_msg_json
  - [MessageAdded] Message added: get_api_msg_json_reply
  npol
@@ -202,22 +202,22 @@ Listing 51 differences:
  - [FileContentsChanged] Number of Messages has increased from 20 to 32
  - [FileContentsChanged] Number of Types has increased from 10 to 12
  - [FileContentsChanged] Number of Enums has increased from 9 to 10
- - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: replaced_by="sfdp_set_sp_node_v2"
- - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: deprecated
  - [MsgOptionAdded] Message sfdp_set_sp_node added option: replaced_by="sfdp_set_sp_node_v2"
  - [MsgOptionAdded] Message sfdp_set_sp_node added option: deprecated
- - [MessageAdded] Message added: sfdp_status
- - [MessageAdded] Message added: sfdp_pre_filter_dump
- - [MessageAdded] Message added: sfdp_status_reply
+ - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: replaced_by="sfdp_set_sp_node_v2"
+ - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: deprecated
  - [MessageAdded] Message added: sfdp_set_sp_node_v2_reply
- - [MessageAdded] Message added: sfdp_get_pre_filter
- - [MessageAdded] Message added: sfdp_get_pre_filter_reply
- - [MessageAdded] Message added: sfdp_kill_session_batch
- - [MessageAdded] Message added: sfdp_kill_session_batch_reply
  - [MessageAdded] Message added: sfdp_pre_filter_details
+ - [MessageAdded] Message added: sfdp_status_reply
  - [MessageAdded] Message added: sfdp_set_pre_filter
- - [MessageAdded] Message added: sfdp_set_sp_node_v2
+ - [MessageAdded] Message added: sfdp_get_pre_filter
+ - [MessageAdded] Message added: sfdp_kill_session_batch
+ - [MessageAdded] Message added: sfdp_pre_filter_dump
+ - [MessageAdded] Message added: sfdp_kill_session_batch_reply
  - [MessageAdded] Message added: sfdp_set_pre_filter_reply
+ - [MessageAdded] Message added: sfdp_status
+ - [MessageAdded] Message added: sfdp_set_sp_node_v2
+ - [MessageAdded] Message added: sfdp_get_pre_filter_reply
  sfdp_types
  - [FileCRC] File CRC changed from 0x2cd47f8b to 0x7f073ce3
  - [FileContentsChanged] Number of Types has increased from 10 to 11
