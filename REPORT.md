@@ -25,138 +25,139 @@
   17 │ crypto                │ 1.0.1   │ 2a68080c │ core    │       - │        6 │     2 │     3 │         
   18 │ crypto_sw_scheduler   │ 1.1.0   │ f4b02951 │ plugins │       - │        2 │     - │     1 │         
   19 │ ct6                   │ 1.0.0   │ 5c824a95 │ plugins │       1 │        2 │     - │     1 │         
-  20 │ det44                 │ 1.0.0   │ 6d6e88dd │ plugins │       3 │       38 │     - │    19 │         
-  21 │ dev                   │ 0.0.1   │ 86eacf88 │ core    │       - │        8 │     2 │     4 │         
-  22 │ dhcp                  │ 3.0.1   │ c519013a │ plugins │       3 │       31 │     9 │    14 │         
-  23 │ dhcp6_ia_na_client_cp │ 1.0.1   │ 6e8abdfb │ plugins │       1 │        2 │     - │     1 │         
-  24 │ dhcp6_pd_client_cp    │ 2.0.0   │ d4418668 │ plugins │       2 │        4 │     - │     2 │         
-  25 │ dns                   │ 1.0.0   │ 269575cd │ plugins │       - │        8 │     - │     4 │         
-  26 │ dslite                │ 1.0.0   │ 1afa049b │ plugins │       2 │       12 │     - │     6 │         
-  27 │ ethernet_types        │ 1.0.0   │ f24103d6 │ core    │       - │        - │     1 │     - │         
-  28 │ feature               │ 1.0.2   │ 30d6f180 │ core    │       1 │        4 │     - │     2 │         
-  29 │ fib                   │ 1.0.0   │ 4ef4abc1 │ core    │       2 │        4 │     1 │     2 │         
-  30 │ fib_types             │ 2.0.1   │ 21fd785b │ core    │       1 │        - │     6 │     - │         
-  31 │ flow                  │ 1.0.5   │ 2e3ba88e │ core    │       4 │       24 │     - │    12 │         
-  32 │ flow_types            │ 0.0.4   │ 5657caac │ core    │       2 │        - │    27 │     - │         
-  33 │ flowprobe             │ 2.1.0   │ 72c9c142 │ plugins │       1 │       12 │     4 │     6 │         
-  34 │ gateway               │ 0.0.1   │ 84648166 │ plugins │       3 │        4 │     1 │     2 │         
-  35 │ geneve                │ 2.1.0   │ e3dbb8a3 │ plugins │       3 │        8 │     - │     4 │         
-  36 │ graph                 │ 1.0.0   │ a0b3fd1c │ plugins │       - │        3 │     1 │     1 │         
-  37 │ gre                   │ 2.2.0   │ 1bfeec2  │ plugins │       3 │       13 │     3 │     5 │         
-  38 │ gso                   │ 1.0.0   │ 81a73026 │ core    │       1 │        2 │     - │     1 │         
-  39 │ gtpu                  │ 2.1.0   │ dbbb4325 │ plugins │       2 │       18 │     4 │     9 │         
-  40 │ http_static           │ 2.5.0   │ 293f6ad8 │ plugins │       - │        8 │     - │     4 │         
-  41 │ idpf                  │ 1.0.0   │ 48384ea8 │ plugins │       1 │        4 │     - │     2 │         
-  42 │ igmp                  │ 1.0.0   │ 95a4ff29 │ plugins │       2 │       19 │     4 │     9 │         
-  43 │ ikev2                 │ 1.0.1   │ 934066d2 │ plugins │       3 │       60 │     - │    30 │         
-  44 │ ikev2_types           │ 1.0.0   │ 67a53a36 │ plugins │       2 │        - │    16 │     - │         
-  45 │ interface             │ 3.2.5   │ 98d849f6 │ core    │       3 │       80 │     - │    39 │         
-  46 │ interface_input       │ 0.0.1   │ 685eb5e0 │ plugins │       2 │        2 │     - │     1 │         
-  47 │ interface_types       │ 1.0.0   │ 7f2ba79a │ core    │       - │        - │     8 │     - │         
-  48 │ ioam_cache            │ 1.0.0   │ d0a0cf20 │ plugins │       - │        2 │     - │     1 │         
-  49 │ ioam_export           │ 1.0.0   │ 26bebf64 │ plugins │       1 │        2 │     - │     1 │         
-  50 │ ioam_vxlan_gpe        │ 1.0.0   │ b49eb0b9 │ plugins │       1 │       12 │     - │     6 │         
-  51 │ ip                    │ 3.2.0   │ c55aec44 │ core    │       5 │       95 │    10 │    47 │         
-  52 │ ip6_dad               │ 1.0.0   │ f43fb69c │ core    │       2 │        7 │     1 │     3 │         
-  53 │ ip6_nd                │ 1.1.0   │ 5f19a809 │ core    │       2 │       17 │     2 │     8 │         
-  54 │ ip_neighbor           │ 1.0.1   │ 36db39bd │ core    │       3 │       20 │     3 │     9 │         
-  55 │ ip_session_redirect   │ 0.3.0   │ 54be863a │ plugins │       3 │        8 │     - │     4 │         
-  56 │ ip_types              │ 3.0.0   │ fee023ed │ core    │       - │        - │    19 │     - │         
-  57 │ ipfix_export          │ 2.0.3   │ 63e0810a │ core    │       1 │       19 │     - │     9 │         
-  58 │ ipip                  │ 2.0.2   │ 4609caba │ plugins │       3 │       10 │     1 │     5 │         
-  59 │ ipsec                 │ 5.0.2   │ 8d9c3489 │ core    │       4 │       60 │     2 │    30 │         
-  60 │ ipsec_types           │ 3.0.1   │ 9b9b8bc  │ core    │       3 │        - │    12 │     - │         
-  61 │ l2                    │ 3.3.0   │ 1a53d6cc │ core    │       3 │       72 │     7 │    35 │         
-  62 │ l2tp                  │ 2.0.0   │ 256cef81 │ plugins │       3 │       10 │     1 │     5 │         
-  63 │ l3xc                  │ 1.0.1   │ 520bfc6e │ plugins │       3 │        8 │     1 │     4 │         
-  64 │ lacp                  │ 2.0.0   │ e1609dab │ plugins │       2 │        2 │     - │     1 │         
-  65 │ lb                    │ 1.3.0   │ ee873468 │ plugins │       3 │       28 │     - │    14 │         
-  66 │ lb_types              │ 1.0.0   │ a59f305c │ plugins │       1 │        - │     7 │     - │         
-  67 │ lcp                   │ 1.0.0   │ 68b5c2b5 │ plugins │       1 │       31 │     1 │    15 │         
-  68 │ lisp                  │ 2.0.0   │ cb04530f │ plugins │       4 │       60 │     2 │    30 │         
-  69 │ lisp_gpe              │ 2.0.0   │ 92611b0  │ plugins │       4 │       20 │     3 │    10 │         
-  70 │ lisp_types            │ 1.0.0   │ f05d92a6 │ plugins │       3 │        - │     8 │     - │         
-  71 │ lldp                  │ 2.0.0   │ d541380d │ plugins │       2 │        7 │     2 │     3 │         
-  72 │ mactime               │ 2.0.0   │ c72e296e │ plugins │       2 │        7 │     2 │     3 │         
-  73 │ map                   │ 4.2.1   │ d1f7f56c │ plugins │       2 │       32 │     - │    16 │         
-  74 │ mdata                 │ 0.1.0   │ 5bd69477 │ plugins │       1 │        2 │     - │     1 │         
-  75 │ memclnt               │ 2.2.0   │ bb41061e │ core    │       - │       32 │     2 │    18 │         
-  76 │ memif                 │ 3.1.0   │ d48ac702 │ plugins │       2 │       14 │     2 │     7 │         
-  77 │ mfib_types            │ 1.0.0   │ d2b57aaf │ core    │       2 │        - │     3 │     - │         
-  78 │ mpls                  │ 1.1.1   │ df2aeee2 │ core    │       3 │       18 │     3 │     9 │         
-  79 │ mss_clamp             │ 1.0.0   │ ea8186c0 │ plugins │       1 │        5 │     1 │     2 │         
-  80 │ nat                   │ 0.0.1   │ 31e543b8 │ plugins │       2 │        6 │     - │     3 │         
-  81 │ nat44_ed              │ 5.5.0   │ 6f9bc302 │ plugins │       3 │       75 │     2 │    37 │         
-  82 │ nat44_ei              │ 1.1.1   │ 88c1fd79 │ plugins │       3 │       80 │     1 │    39 │         
-  83 │ nat64                 │ 1.0.0   │ fbd06e33 │ plugins │       3 │       26 │     - │    13 │         
-  84 │ nat66                 │ 1.0.0   │ a6343f71 │ plugins │       3 │       10 │     - │     5 │         
-  85 │ nat_types             │ 0.0.1   │ 2ca9110f │ plugins │       - │        - │     3 │     - │         
-  86 │ netmap                │ 1.0.0   │ 40e7a84f │ plugins │       - │        4 │     - │     2 │         
-  87 │ npol                  │ 0.1.0   │ 79451d1  │ plugins │       2 │       22 │    15 │    11 │         
-  88 │ npt66                 │ 0.0.1   │ 4e353b99 │ plugins │       2 │        2 │     - │     1 │         
-  89 │ nsh                   │ 1.0.0   │ c2f3127d │ plugins │       1 │        8 │     - │     4 │         
-  90 │ nsim                  │ 2.2.1   │ 3b179b8f │ plugins │       1 │        8 │     - │     4 │         
-  91 │ oddbuf                │ 0.1.0   │ 3a1a2c50 │ plugins │       1 │        2 │     - │     1 │         
-  92 │ one                   │ 2.0.0   │ 9f64600e │ plugins │       4 │      108 │     5 │    54 │         
-  93 │ p2p_ethernet          │ 1.0.0   │ 3cfe55da │ plugins │       2 │        4 │     - │     2 │         
-  94 │ pci_types             │ 1.0.0   │ 5d418665 │ core    │       - │        - │     1 │     - │         
-  95 │ pg                    │ 2.1.0   │ eae14b90 │ core    │       1 │       14 │     2 │     7 │         
-  96 │ ping                  │ 0.1.0   │ 5b568e46 │ plugins │       2 │        3 │     - │     1 │         
-  97 │ pipe                  │ 1.0.1   │ c159134a │ plugins │       1 │        6 │     - │     3 │         
-  98 │ pnat                  │ 0.1.1   │ 54bc8e17 │ plugins │       2 │       18 │     4 │     8 │         
-  99 │ policer               │ 3.0.0   │ 5b7970e4 │ plugins │       2 │       27 │     - │    14 │         
- 100 │ policer_types         │ 1.0.0   │ 5838c08b │ plugins │       - │        - │     6 │     - │         
- 101 │ pot                   │ 1.0.0   │ a9d8e55c │ plugins │       - │        8 │     - │     4 │         
- 102 │ pp2                   │ 1.0.0   │ d7ab5bd7 │ plugins │       1 │        4 │     - │     2 │         
- 103 │ pppoe                 │ 2.0.0   │ ec9e86bf │ plugins │       3 │        6 │     - │     3 │         
- 104 │ punt                  │ 2.2.1   │ 24d11934 │ core    │       1 │       10 │     7 │     5 │         
- 105 │ pvti                  │ 0.0.1   │ b319860  │ plugins │       2 │        6 │     1 │     3 │         
- 106 │ qos                   │ 1.1.1   │ 7b7b5955 │ core    │       2 │       19 │     6 │     9 │         
- 107 │ rd_cp                 │ 1.0.1   │ 871c3bee │ core    │       1 │        2 │     - │     1 │         
- 108 │ rdma                  │ 4.0.0   │ c6851367 │ plugins │       1 │       12 │     3 │     6 │         
- 109 │ sasc                  │ 0.0.0   │ 0        │ plugins │       - │        - │     - │     - │         
- 110 │ selog                 │ 0.0.0   │ 58ce3561 │ plugins │       - │       10 │     - │     5 │         
- 111 │ session               │ 4.0.3   │ 85f82b54 │ core    │       2 │       40 │     5 │    20 │         
- 112 │ sfdp                  │ 1.1.0   │ 83088815 │ core    │       2 │       32 │     1 │    16 │         
- 113 │ sfdp_types            │ 1.0.0   │ 7f073ce3 │ core    │       1 │        - │     8 │     - │         
- 114 │ sflow                 │ 0.1.0   │ 273ad146 │ plugins │       1 │       24 │     - │    12 │         
- 115 │ snort                 │ 1.1.0   │ 9826183c │ plugins │       2 │       41 │     2 │    17 │         
- 116 │ span                  │ 2.0.0   │ 34ee02b  │ core    │       1 │        4 │     1 │     2 │         
- 117 │ sr                    │ 2.1.0   │ 23e3f650 │ core    │       3 │       32 │     3 │    16 │         
- 118 │ sr_mobile             │ 0.1.0   │ 2a93fd77 │ plugins │       5 │        4 │     - │     2 │         
- 119 │ sr_mobile_types       │ 0.1.0   │ 7afa7d45 │ plugins │       - │        - │     1 │     - │         
- 120 │ sr_mpls               │ 3.0.0   │ 156edb17 │ plugins │       3 │       10 │     - │     5 │         
- 121 │ sr_pt                 │ 1.0.0   │ 1fddedad │ core    │       1 │        6 │     - │     3 │         
- 122 │ sr_types              │ 1.0.0   │ 7955bd50 │ core    │       - │        - │     3 │     - │         
- 123 │ stn                   │ 2.0.0   │ 9cfaef64 │ plugins │       2 │        4 │     - │     2 │         
- 124 │ svs                   │ 1.0.0   │ 816cf275 │ plugins │       2 │       10 │     - │     5 │         
- 125 │ syslog                │ 1.0.0   │ 5ad12a74 │ core    │       1 │        8 │     1 │     4 │         
- 126 │ tapv2                 │ 4.0.0   │ c2f80dc7 │ plugins │       3 │        8 │     1 │     4 │         
- 127 │ tcp                   │ 2.0.0   │ 93d07485 │ core    │       1 │        2 │     - │     1 │         
- 128 │ tcp_check             │ 0.0.1   │ 23a387df │ plugins │       2 │        2 │     1 │     1 │         
- 129 │ teib                  │ 1.0.0   │ 14ded985 │ core    │       2 │        4 │     1 │     2 │         
- 130 │ tls_openssl           │ 2.0.0   │ 7386fbcd │ plugins │       - │        2 │     - │     1 │         
- 131 │ tm                    │ 0.1.0   │ ec96e6f1 │ core    │       - │       26 │     - │    13 │         
- 132 │ trace                 │ 1.0.0   │ 397cbf90 │ plugins │       - │        6 │     - │     3 │         
- 133 │ tracedump             │ 0.2.0   │ 56abf80a │ plugins │       - │       17 │     1 │     8 │         
- 134 │ tracenode             │ 0.1.0   │ dbc1eb27 │ plugins │       1 │        2 │     - │     1 │         
- 135 │ tracepath             │ 0.0.1   │ a7af83d4 │ plugins │       - │        2 │     1 │     1 │         
- 136 │ tunnel_types          │ 1.0.1   │ 882f6758 │ core    │       2 │        - │     4 │     - │         
- 137 │ udp                   │ 1.1.0   │ 6804c5af │ core    │       1 │        8 │     3 │     4 │         
- 138 │ udp_ping              │ 3.0.0   │ 16d961db │ plugins │       1 │        4 │     - │     2 │         
- 139 │ urpf                  │ 1.0.0   │ 88759016 │ plugins │       3 │        6 │     1 │     3 │         
- 140 │ vhost_user            │ 4.1.1   │ d49ae8cd │ plugins │       3 │       12 │     - │     6 │         
- 141 │ virtio                │ 3.0.0   │ a507d784 │ core    │       3 │        8 │     1 │     4 │         
- 142 │ virtio_types          │ 1.0.0   │ 7a70a44e │ core    │       - │        - │     2 │     - │         
- 143 │ vlib                  │ 1.0.0   │ 54818827 │ core    │       - │       18 │     2 │     9 │         
- 144 │ vmxnet3               │ 1.2.0   │ 609454ea │ plugins │       2 │        8 │     2 │     4 │         
- 145 │ vpe                   │ 1.7.0   │ bbfa7484 │ core    │       1 │        6 │     - │     3 │         
- 146 │ vpe_types             │ 1.0.0   │ 5f754a1c │ core    │       - │        - │     4 │     - │         
- 147 │ vrrp                  │ 1.1.1   │ 674aea12 │ plugins │       3 │       21 │     7 │    10 │         
- 148 │ vxlan                 │ 2.1.0   │ 95381587 │ plugins │       2 │       14 │     - │     7 │         
- 149 │ vxlan_gpe             │ 2.1.0   │ 3bc06278 │ plugins │       2 │       10 │     - │     5 │         
- 150 │ vxlan_gpe_ioam_export │ 1.0.0   │ 26bebf64 │ plugins │       1 │        2 │     - │     1 │         
- 151 │ wireguard             │ 1.4.0   │ 709f48a6 │ plugins │       2 │       21 │     4 │    10 │         
+  20 │ ddos_filter           │ 1.0.0   │ 692e6691 │ plugins │       2 │       20 │     4 │    10 │         
+  21 │ det44                 │ 1.0.0   │ 6d6e88dd │ plugins │       3 │       38 │     - │    19 │         
+  22 │ dev                   │ 0.0.1   │ 86eacf88 │ core    │       - │        8 │     2 │     4 │         
+  23 │ dhcp                  │ 3.0.1   │ c519013a │ plugins │       3 │       31 │     9 │    14 │         
+  24 │ dhcp6_ia_na_client_cp │ 1.0.1   │ 6e8abdfb │ plugins │       1 │        2 │     - │     1 │         
+  25 │ dhcp6_pd_client_cp    │ 2.0.0   │ d4418668 │ plugins │       2 │        4 │     - │     2 │         
+  26 │ dns                   │ 1.0.0   │ 269575cd │ plugins │       - │        8 │     - │     4 │         
+  27 │ dslite                │ 1.0.0   │ 1afa049b │ plugins │       2 │       12 │     - │     6 │         
+  28 │ ethernet_types        │ 1.0.0   │ f24103d6 │ core    │       - │        - │     1 │     - │         
+  29 │ feature               │ 1.0.2   │ 30d6f180 │ core    │       1 │        4 │     - │     2 │         
+  30 │ fib                   │ 1.0.0   │ 4ef4abc1 │ core    │       2 │        4 │     1 │     2 │         
+  31 │ fib_types             │ 2.0.1   │ 21fd785b │ core    │       1 │        - │     6 │     - │         
+  32 │ flow                  │ 1.0.5   │ 2e3ba88e │ core    │       4 │       24 │     - │    12 │         
+  33 │ flow_types            │ 0.0.4   │ 5657caac │ core    │       2 │        - │    27 │     - │         
+  34 │ flowprobe             │ 2.1.0   │ 72c9c142 │ plugins │       1 │       12 │     4 │     6 │         
+  35 │ gateway               │ 0.0.1   │ 84648166 │ plugins │       3 │        4 │     1 │     2 │         
+  36 │ geneve                │ 2.1.0   │ e3dbb8a3 │ plugins │       3 │        8 │     - │     4 │         
+  37 │ graph                 │ 1.0.0   │ a0b3fd1c │ plugins │       - │        3 │     1 │     1 │         
+  38 │ gre                   │ 2.2.0   │ 1bfeec2  │ plugins │       3 │       13 │     3 │     5 │         
+  39 │ gso                   │ 1.0.0   │ 81a73026 │ core    │       1 │        2 │     - │     1 │         
+  40 │ gtpu                  │ 2.1.0   │ dbbb4325 │ plugins │       2 │       18 │     4 │     9 │         
+  41 │ http_static           │ 2.5.0   │ 293f6ad8 │ plugins │       - │        8 │     - │     4 │         
+  42 │ idpf                  │ 1.0.0   │ 48384ea8 │ plugins │       1 │        4 │     - │     2 │         
+  43 │ igmp                  │ 1.0.0   │ 95a4ff29 │ plugins │       2 │       19 │     4 │     9 │         
+  44 │ ikev2                 │ 1.0.1   │ 934066d2 │ plugins │       3 │       60 │     - │    30 │         
+  45 │ ikev2_types           │ 1.0.0   │ 67a53a36 │ plugins │       2 │        - │    16 │     - │         
+  46 │ interface             │ 3.2.5   │ 98d849f6 │ core    │       3 │       80 │     - │    39 │         
+  47 │ interface_input       │ 0.0.1   │ 685eb5e0 │ plugins │       2 │        2 │     - │     1 │         
+  48 │ interface_types       │ 1.0.0   │ 7f2ba79a │ core    │       - │        - │     8 │     - │         
+  49 │ ioam_cache            │ 1.0.0   │ d0a0cf20 │ plugins │       - │        2 │     - │     1 │         
+  50 │ ioam_export           │ 1.0.0   │ 26bebf64 │ plugins │       1 │        2 │     - │     1 │         
+  51 │ ioam_vxlan_gpe        │ 1.0.0   │ b49eb0b9 │ plugins │       1 │       12 │     - │     6 │         
+  52 │ ip                    │ 3.2.0   │ c55aec44 │ core    │       5 │       95 │    10 │    47 │         
+  53 │ ip6_dad               │ 1.0.0   │ f43fb69c │ core    │       2 │        7 │     1 │     3 │         
+  54 │ ip6_nd                │ 1.1.0   │ 5f19a809 │ core    │       2 │       17 │     2 │     8 │         
+  55 │ ip_neighbor           │ 1.0.1   │ 36db39bd │ core    │       3 │       20 │     3 │     9 │         
+  56 │ ip_session_redirect   │ 0.3.0   │ 54be863a │ plugins │       3 │        8 │     - │     4 │         
+  57 │ ip_types              │ 3.0.0   │ fee023ed │ core    │       - │        - │    19 │     - │         
+  58 │ ipfix_export          │ 2.0.3   │ 63e0810a │ core    │       1 │       19 │     - │     9 │         
+  59 │ ipip                  │ 2.0.2   │ 4609caba │ plugins │       3 │       10 │     1 │     5 │         
+  60 │ ipsec                 │ 5.0.2   │ 8d9c3489 │ core    │       4 │       60 │     2 │    30 │         
+  61 │ ipsec_types           │ 3.0.1   │ 9b9b8bc  │ core    │       3 │        - │    12 │     - │         
+  62 │ l2                    │ 3.3.0   │ 1a53d6cc │ core    │       3 │       72 │     7 │    35 │         
+  63 │ l2tp                  │ 2.0.0   │ 256cef81 │ plugins │       3 │       10 │     1 │     5 │         
+  64 │ l3xc                  │ 1.0.1   │ 520bfc6e │ plugins │       3 │        8 │     1 │     4 │         
+  65 │ lacp                  │ 2.0.0   │ e1609dab │ plugins │       2 │        2 │     - │     1 │         
+  66 │ lb                    │ 1.3.0   │ ee873468 │ plugins │       3 │       28 │     - │    14 │         
+  67 │ lb_types              │ 1.0.0   │ a59f305c │ plugins │       1 │        - │     7 │     - │         
+  68 │ lcp                   │ 1.0.0   │ 68b5c2b5 │ plugins │       1 │       31 │     1 │    15 │         
+  69 │ lisp                  │ 2.0.0   │ cb04530f │ plugins │       4 │       60 │     2 │    30 │         
+  70 │ lisp_gpe              │ 2.0.0   │ 92611b0  │ plugins │       4 │       20 │     3 │    10 │         
+  71 │ lisp_types            │ 1.0.0   │ f05d92a6 │ plugins │       3 │        - │     8 │     - │         
+  72 │ lldp                  │ 2.0.0   │ d541380d │ plugins │       2 │        7 │     2 │     3 │         
+  73 │ mactime               │ 2.0.0   │ c72e296e │ plugins │       2 │        7 │     2 │     3 │         
+  74 │ map                   │ 4.2.1   │ d1f7f56c │ plugins │       2 │       32 │     - │    16 │         
+  75 │ mdata                 │ 0.1.0   │ 5bd69477 │ plugins │       1 │        2 │     - │     1 │         
+  76 │ memclnt               │ 2.2.0   │ bb41061e │ core    │       - │       32 │     2 │    18 │         
+  77 │ memif                 │ 3.1.0   │ d48ac702 │ plugins │       2 │       14 │     2 │     7 │         
+  78 │ mfib_types            │ 1.0.0   │ d2b57aaf │ core    │       2 │        - │     3 │     - │         
+  79 │ mpls                  │ 1.1.1   │ df2aeee2 │ core    │       3 │       18 │     3 │     9 │         
+  80 │ mss_clamp             │ 1.0.0   │ ea8186c0 │ plugins │       1 │        5 │     1 │     2 │         
+  81 │ nat                   │ 0.0.1   │ 31e543b8 │ plugins │       2 │        6 │     - │     3 │         
+  82 │ nat44_ed              │ 5.5.0   │ 6f9bc302 │ plugins │       3 │       75 │     2 │    37 │         
+  83 │ nat44_ei              │ 1.1.1   │ 88c1fd79 │ plugins │       3 │       80 │     1 │    39 │         
+  84 │ nat64                 │ 1.0.0   │ fbd06e33 │ plugins │       3 │       26 │     - │    13 │         
+  85 │ nat66                 │ 1.0.0   │ a6343f71 │ plugins │       3 │       10 │     - │     5 │         
+  86 │ nat_types             │ 0.0.1   │ 2ca9110f │ plugins │       - │        - │     3 │     - │         
+  87 │ netmap                │ 1.0.0   │ 40e7a84f │ plugins │       - │        4 │     - │     2 │         
+  88 │ npol                  │ 0.1.0   │ 79451d1  │ plugins │       2 │       22 │    15 │    11 │         
+  89 │ npt66                 │ 0.0.1   │ 4e353b99 │ plugins │       2 │        2 │     - │     1 │         
+  90 │ nsh                   │ 1.0.0   │ c2f3127d │ plugins │       1 │        8 │     - │     4 │         
+  91 │ nsim                  │ 2.2.1   │ 3b179b8f │ plugins │       1 │        8 │     - │     4 │         
+  92 │ oddbuf                │ 0.1.0   │ 3a1a2c50 │ plugins │       1 │        2 │     - │     1 │         
+  93 │ one                   │ 2.0.0   │ 9f64600e │ plugins │       4 │      108 │     5 │    54 │         
+  94 │ p2p_ethernet          │ 1.0.0   │ 3cfe55da │ plugins │       2 │        4 │     - │     2 │         
+  95 │ pci_types             │ 1.0.0   │ 5d418665 │ core    │       - │        - │     1 │     - │         
+  96 │ pg                    │ 2.1.0   │ eae14b90 │ core    │       1 │       14 │     2 │     7 │         
+  97 │ ping                  │ 0.1.0   │ 5b568e46 │ plugins │       2 │        3 │     - │     1 │         
+  98 │ pipe                  │ 1.0.1   │ c159134a │ plugins │       1 │        6 │     - │     3 │         
+  99 │ pnat                  │ 0.1.1   │ 54bc8e17 │ plugins │       2 │       18 │     4 │     8 │         
+ 100 │ policer               │ 3.0.0   │ 5b7970e4 │ plugins │       2 │       27 │     - │    14 │         
+ 101 │ policer_types         │ 1.0.0   │ 5838c08b │ plugins │       - │        - │     6 │     - │         
+ 102 │ pot                   │ 1.0.0   │ a9d8e55c │ plugins │       - │        8 │     - │     4 │         
+ 103 │ pp2                   │ 1.0.0   │ d7ab5bd7 │ plugins │       1 │        4 │     - │     2 │         
+ 104 │ pppoe                 │ 2.0.0   │ ec9e86bf │ plugins │       3 │        6 │     - │     3 │         
+ 105 │ punt                  │ 2.2.1   │ 24d11934 │ core    │       1 │       10 │     7 │     5 │         
+ 106 │ pvti                  │ 0.0.1   │ b319860  │ plugins │       2 │        6 │     1 │     3 │         
+ 107 │ qos                   │ 1.1.1   │ 7b7b5955 │ core    │       2 │       19 │     6 │     9 │         
+ 108 │ rd_cp                 │ 1.0.1   │ 871c3bee │ core    │       1 │        2 │     - │     1 │         
+ 109 │ rdma                  │ 4.0.0   │ c6851367 │ plugins │       1 │       12 │     3 │     6 │         
+ 110 │ sasc                  │ 0.0.0   │ 0        │ plugins │       - │        - │     - │     - │         
+ 111 │ selog                 │ 0.0.0   │ 58ce3561 │ plugins │       - │       10 │     - │     5 │         
+ 112 │ session               │ 4.0.3   │ 85f82b54 │ core    │       2 │       40 │     5 │    20 │         
+ 113 │ sfdp                  │ 1.1.0   │ 83088815 │ core    │       2 │       32 │     1 │    16 │         
+ 114 │ sfdp_types            │ 1.0.0   │ 7f073ce3 │ core    │       1 │        - │     8 │     - │         
+ 115 │ sflow                 │ 0.1.0   │ 273ad146 │ plugins │       1 │       24 │     - │    12 │         
+ 116 │ snort                 │ 1.1.0   │ 9826183c │ plugins │       2 │       41 │     2 │    17 │         
+ 117 │ span                  │ 2.0.0   │ 34ee02b  │ core    │       1 │        4 │     1 │     2 │         
+ 118 │ sr                    │ 2.1.0   │ 23e3f650 │ core    │       3 │       32 │     3 │    16 │         
+ 119 │ sr_mobile             │ 0.1.0   │ 2a93fd77 │ plugins │       5 │        4 │     - │     2 │         
+ 120 │ sr_mobile_types       │ 0.1.0   │ 7afa7d45 │ plugins │       - │        - │     1 │     - │         
+ 121 │ sr_mpls               │ 3.0.0   │ 156edb17 │ plugins │       3 │       10 │     - │     5 │         
+ 122 │ sr_pt                 │ 1.0.0   │ 1fddedad │ core    │       1 │        6 │     - │     3 │         
+ 123 │ sr_types              │ 1.0.0   │ 7955bd50 │ core    │       - │        - │     3 │     - │         
+ 124 │ stn                   │ 2.0.0   │ 9cfaef64 │ plugins │       2 │        4 │     - │     2 │         
+ 125 │ svs                   │ 1.0.0   │ 816cf275 │ plugins │       2 │       10 │     - │     5 │         
+ 126 │ syslog                │ 1.0.0   │ 5ad12a74 │ core    │       1 │        8 │     1 │     4 │         
+ 127 │ tapv2                 │ 4.0.0   │ c2f80dc7 │ plugins │       3 │        8 │     1 │     4 │         
+ 128 │ tcp                   │ 2.0.0   │ 93d07485 │ core    │       1 │        2 │     - │     1 │         
+ 129 │ tcp_check             │ 0.0.1   │ 23a387df │ plugins │       2 │        2 │     1 │     1 │         
+ 130 │ teib                  │ 1.0.0   │ 14ded985 │ core    │       2 │        4 │     1 │     2 │         
+ 131 │ tls_openssl           │ 2.0.0   │ 7386fbcd │ plugins │       - │        2 │     - │     1 │         
+ 132 │ tm                    │ 0.1.0   │ ec96e6f1 │ core    │       - │       26 │     - │    13 │         
+ 133 │ trace                 │ 1.0.0   │ 397cbf90 │ plugins │       - │        6 │     - │     3 │         
+ 134 │ tracedump             │ 0.2.0   │ 56abf80a │ plugins │       - │       17 │     1 │     8 │         
+ 135 │ tracenode             │ 0.1.0   │ dbc1eb27 │ plugins │       1 │        2 │     - │     1 │         
+ 136 │ tracepath             │ 0.0.1   │ a7af83d4 │ plugins │       - │        2 │     1 │     1 │         
+ 137 │ tunnel_types          │ 1.0.1   │ 882f6758 │ core    │       2 │        - │     4 │     - │         
+ 138 │ udp                   │ 1.1.0   │ 6804c5af │ core    │       1 │        8 │     3 │     4 │         
+ 139 │ udp_ping              │ 3.0.0   │ 16d961db │ plugins │       1 │        4 │     - │     2 │         
+ 140 │ urpf                  │ 1.0.0   │ 88759016 │ plugins │       3 │        6 │     1 │     3 │         
+ 141 │ vhost_user            │ 4.1.1   │ d49ae8cd │ plugins │       3 │       12 │     - │     6 │         
+ 142 │ virtio                │ 3.0.0   │ a507d784 │ core    │       3 │        8 │     1 │     4 │         
+ 143 │ virtio_types          │ 1.0.0   │ 7a70a44e │ core    │       - │        - │     2 │     - │         
+ 144 │ vlib                  │ 1.0.0   │ 54818827 │ core    │       - │       18 │     2 │     9 │         
+ 145 │ vmxnet3               │ 1.2.0   │ 609454ea │ plugins │       2 │        8 │     2 │     4 │         
+ 146 │ vpe                   │ 1.7.0   │ bbfa7484 │ core    │       1 │        6 │     - │     3 │         
+ 147 │ vpe_types             │ 1.0.0   │ 5f754a1c │ core    │       - │        - │     4 │     - │         
+ 148 │ vrrp                  │ 1.1.1   │ 674aea12 │ plugins │       3 │       21 │     7 │    10 │         
+ 149 │ vxlan                 │ 2.1.0   │ 95381587 │ plugins │       2 │       14 │     - │     7 │         
+ 150 │ vxlan_gpe             │ 2.1.0   │ 3bc06278 │ plugins │       2 │       10 │     - │     5 │         
+ 151 │ vxlan_gpe_ioam_export │ 1.0.0   │ 26bebf64 │ plugins │       1 │        2 │     - │     1 │         
+ 152 │ wireguard             │ 1.4.0   │ 709f48a6 │ plugins │       2 │       21 │     4 │    10 │         
 ```
 
 </details>
@@ -165,8 +166,10 @@
 <summary><h2>Changes since latest VPP release</h2></summary>
 
 ```
-Listing 51 differences:
- - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1376-g2d707c3b0
+Listing 53 differences:
+ - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1438-g92ba142ff
+ - [FilesCount] Total file count increased from 151 to 152
+ - [FileAdded] File added: ddos_filter
  bfd
  - [FileMoved] File moved from core/bfd.api.json to plugins/bfd.api.json
  lb
@@ -183,8 +186,8 @@ Listing 51 differences:
  - [FileVersion] File version changed from 2.1.0 to 2.2.0
  - [FileCRC] File CRC changed from 0xb197c551 to 0xbb41061e
  - [FileContentsChanged] Number of Messages has increased from 28 to 32
- - [MessageAdded] Message added: get_api_msg_list_reply
  - [MessageAdded] Message added: get_api_msg_list
+ - [MessageAdded] Message added: get_api_msg_list_reply
  - [MessageAdded] Message added: get_api_msg_json
  - [MessageAdded] Message added: get_api_msg_json_reply
  npol
@@ -202,22 +205,22 @@ Listing 51 differences:
  - [FileContentsChanged] Number of Messages has increased from 20 to 32
  - [FileContentsChanged] Number of Types has increased from 10 to 12
  - [FileContentsChanged] Number of Enums has increased from 9 to 10
+ - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: deprecated
+ - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: replaced_by="sfdp_set_sp_node_v2"
  - [MsgOptionAdded] Message sfdp_set_sp_node added option: replaced_by="sfdp_set_sp_node_v2"
  - [MsgOptionAdded] Message sfdp_set_sp_node added option: deprecated
- - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: replaced_by="sfdp_set_sp_node_v2"
- - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: deprecated
- - [MessageAdded] Message added: sfdp_set_sp_node_v2_reply
- - [MessageAdded] Message added: sfdp_pre_filter_details
- - [MessageAdded] Message added: sfdp_status_reply
- - [MessageAdded] Message added: sfdp_set_pre_filter
  - [MessageAdded] Message added: sfdp_get_pre_filter
- - [MessageAdded] Message added: sfdp_kill_session_batch
+ - [MessageAdded] Message added: sfdp_set_pre_filter
+ - [MessageAdded] Message added: sfdp_status_reply
+ - [MessageAdded] Message added: sfdp_get_pre_filter_reply
+ - [MessageAdded] Message added: sfdp_pre_filter_details
  - [MessageAdded] Message added: sfdp_pre_filter_dump
  - [MessageAdded] Message added: sfdp_kill_session_batch_reply
+ - [MessageAdded] Message added: sfdp_set_sp_node_v2_reply
  - [MessageAdded] Message added: sfdp_set_pre_filter_reply
  - [MessageAdded] Message added: sfdp_status
+ - [MessageAdded] Message added: sfdp_kill_session_batch
  - [MessageAdded] Message added: sfdp_set_sp_node_v2
- - [MessageAdded] Message added: sfdp_get_pre_filter_reply
  sfdp_types
  - [FileCRC] File CRC changed from 0x2cd47f8b to 0x7f073ce3
  - [FileContentsChanged] Number of Types has increased from 10 to 11
