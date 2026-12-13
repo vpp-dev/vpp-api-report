@@ -49,7 +49,7 @@
   41 │ http_static           │ 2.5.0   │ 293f6ad8 │ plugins │       - │        8 │     - │     4 │         
   42 │ idpf                  │ 1.0.0   │ 48384ea8 │ plugins │       1 │        4 │     - │     2 │         
   43 │ igmp                  │ 1.0.0   │ 95a4ff29 │ plugins │       2 │       19 │     4 │     9 │         
-  44 │ ikev2                 │ 1.0.1   │ 934066d2 │ plugins │       3 │       60 │     - │    30 │         
+  44 │ ikev2                 │ 1.0.1   │ 4cae8919 │ plugins │       3 │       68 │     - │    34 │         
   45 │ ikev2_types           │ 1.0.0   │ 67a53a36 │ plugins │       2 │        - │    16 │     - │         
   46 │ interface             │ 3.2.5   │ 98d849f6 │ core    │       3 │       80 │     - │    39 │         
   47 │ interface_input       │ 0.0.1   │ 685eb5e0 │ plugins │       2 │        2 │     - │     1 │         
@@ -166,12 +166,23 @@
 <summary><h2>Changes since latest VPP release</h2></summary>
 
 ```
-Listing 53 differences:
- - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1501-gfc4b3eae8
+Listing 63 differences:
+ - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1573-gfcee8d28c
  - [FilesCount] Total file count increased from 151 to 152
  - [FileAdded] File added: ddos_filter
  bfd
  - [FileMoved] File moved from core/bfd.api.json to plugins/bfd.api.json
+ ikev2
+ - [FileCRC] File CRC changed from 0x934066d2 to 0x4cae8919
+ - [FileContentsChanged] Number of Messages has increased from 60 to 68
+ - [MessageAdded] Message added: ikev2_initiate_rekey_ike_sa_reply
+ - [MessageAdded] Message added: ikev2_set_local_cert
+ - [MessageAdded] Message added: ikev2_set_local_cert_reply
+ - [MessageAdded] Message added: ikev2_set_ike_sa_lifetime
+ - [MessageAdded] Message added: ikev2_set_ike_sa_lifetime_reply
+ - [MessageAdded] Message added: ikev2_profile_set_auth_ca_reply
+ - [MessageAdded] Message added: ikev2_initiate_rekey_ike_sa
+ - [MessageAdded] Message added: ikev2_profile_set_auth_ca
  lb
  - [FileVersion] File version changed from 1.2.0 to 1.3.0
  - [FileCRC] File CRC changed from 0xac602d7b to 0xee873468
@@ -186,9 +197,9 @@ Listing 53 differences:
  - [FileVersion] File version changed from 2.1.0 to 2.2.0
  - [FileCRC] File CRC changed from 0xb197c551 to 0xbb41061e
  - [FileContentsChanged] Number of Messages has increased from 28 to 32
+ - [MessageAdded] Message added: get_api_msg_list
  - [MessageAdded] Message added: get_api_msg_list_reply
  - [MessageAdded] Message added: get_api_msg_json
- - [MessageAdded] Message added: get_api_msg_list
  - [MessageAdded] Message added: get_api_msg_json_reply
  npol
  - [FileCRC] File CRC changed from 0x4d281077 to 0x79451d1
@@ -209,18 +220,18 @@ Listing 53 differences:
  - [MsgOptionAdded] Message sfdp_set_sp_node added option: deprecated
  - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: deprecated
  - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: replaced_by="sfdp_set_sp_node_v2"
+ - [MessageAdded] Message added: sfdp_get_pre_filter
+ - [MessageAdded] Message added: sfdp_kill_session_batch
+ - [MessageAdded] Message added: sfdp_set_sp_node_v2
+ - [MessageAdded] Message added: sfdp_set_pre_filter_reply
+ - [MessageAdded] Message added: sfdp_pre_filter_dump
+ - [MessageAdded] Message added: sfdp_set_pre_filter
+ - [MessageAdded] Message added: sfdp_get_pre_filter_reply
  - [MessageAdded] Message added: sfdp_status
  - [MessageAdded] Message added: sfdp_status_reply
- - [MessageAdded] Message added: sfdp_pre_filter_dump
- - [MessageAdded] Message added: sfdp_set_pre_filter_reply
- - [MessageAdded] Message added: sfdp_set_sp_node_v2
- - [MessageAdded] Message added: sfdp_get_pre_filter_reply
- - [MessageAdded] Message added: sfdp_pre_filter_details
- - [MessageAdded] Message added: sfdp_get_pre_filter
- - [MessageAdded] Message added: sfdp_kill_session_batch_reply
- - [MessageAdded] Message added: sfdp_kill_session_batch
  - [MessageAdded] Message added: sfdp_set_sp_node_v2_reply
- - [MessageAdded] Message added: sfdp_set_pre_filter
+ - [MessageAdded] Message added: sfdp_pre_filter_details
+ - [MessageAdded] Message added: sfdp_kill_session_batch_reply
  sfdp_types
  - [FileCRC] File CRC changed from 0x2cd47f8b to 0x7f073ce3
  - [FileContentsChanged] Number of Types has increased from 10 to 11
