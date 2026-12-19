@@ -115,49 +115,48 @@
  107 │ qos                   │ 1.1.1   │ 7b7b5955 │ core    │       2 │       19 │     6 │     9 │         
  108 │ rd_cp                 │ 1.0.1   │ 871c3bee │ core    │       1 │        2 │     - │     1 │         
  109 │ rdma                  │ 4.0.0   │ c6851367 │ plugins │       1 │       12 │     3 │     6 │         
- 110 │ sasc                  │ 0.0.0   │ 0        │ plugins │       - │        - │     - │     - │         
- 111 │ selog                 │ 0.0.0   │ 58ce3561 │ plugins │       - │       10 │     - │     5 │         
- 112 │ session               │ 4.0.3   │ 85f82b54 │ core    │       2 │       40 │     5 │    20 │         
- 113 │ sfdp                  │ 1.1.0   │ 83088815 │ core    │       2 │       32 │     1 │    16 │         
- 114 │ sfdp_types            │ 1.0.0   │ 7f073ce3 │ core    │       1 │        - │     8 │     - │         
- 115 │ sflow                 │ 0.1.0   │ 273ad146 │ plugins │       1 │       24 │     - │    12 │         
- 116 │ snort                 │ 1.1.0   │ 9826183c │ plugins │       2 │       41 │     2 │    17 │         
- 117 │ span                  │ 2.0.0   │ 34ee02b  │ core    │       1 │        4 │     1 │     2 │         
- 118 │ sr                    │ 2.1.0   │ 23e3f650 │ core    │       3 │       32 │     3 │    16 │         
- 119 │ sr_mobile             │ 0.1.0   │ 2a93fd77 │ plugins │       5 │        4 │     - │     2 │         
- 120 │ sr_mobile_types       │ 0.1.0   │ 7afa7d45 │ plugins │       - │        - │     1 │     - │         
- 121 │ sr_mpls               │ 3.0.0   │ 156edb17 │ plugins │       3 │       10 │     - │     5 │         
- 122 │ sr_pt                 │ 1.0.0   │ 1fddedad │ core    │       1 │        6 │     - │     3 │         
- 123 │ sr_types              │ 1.0.0   │ 7955bd50 │ core    │       - │        - │     3 │     - │         
- 124 │ stn                   │ 2.0.0   │ 9cfaef64 │ plugins │       2 │        4 │     - │     2 │         
- 125 │ svs                   │ 1.0.0   │ 816cf275 │ plugins │       2 │       10 │     - │     5 │         
- 126 │ syslog                │ 1.0.0   │ 5ad12a74 │ core    │       1 │        8 │     1 │     4 │         
- 127 │ tapv2                 │ 4.0.0   │ c2f80dc7 │ plugins │       3 │        8 │     1 │     4 │         
- 128 │ tcp                   │ 2.0.0   │ 93d07485 │ core    │       1 │        2 │     - │     1 │         
- 129 │ tcp_check             │ 0.0.1   │ 23a387df │ plugins │       2 │        2 │     1 │     1 │         
- 130 │ teib                  │ 1.0.0   │ 14ded985 │ core    │       2 │        4 │     1 │     2 │         
- 131 │ tls_openssl           │ 2.0.0   │ 7386fbcd │ plugins │       - │        2 │     - │     1 │         
- 132 │ tm                    │ 0.1.0   │ ec96e6f1 │ core    │       - │       26 │     - │    13 │         
- 133 │ trace                 │ 1.0.0   │ 397cbf90 │ plugins │       - │        6 │     - │     3 │         
- 134 │ tracedump             │ 0.2.0   │ 56abf80a │ plugins │       - │       17 │     1 │     8 │         
- 135 │ tracenode             │ 0.1.0   │ dbc1eb27 │ plugins │       1 │        2 │     - │     1 │         
- 136 │ tracepath             │ 0.0.1   │ a7af83d4 │ plugins │       - │        2 │     1 │     1 │         
- 137 │ tunnel_types          │ 1.0.1   │ 882f6758 │ core    │       2 │        - │     4 │     - │         
- 138 │ udp                   │ 1.1.0   │ 6804c5af │ core    │       1 │        8 │     3 │     4 │         
- 139 │ udp_ping              │ 3.0.0   │ 16d961db │ plugins │       1 │        4 │     - │     2 │         
- 140 │ urpf                  │ 1.0.0   │ 88759016 │ plugins │       3 │        6 │     1 │     3 │         
- 141 │ vhost_user            │ 4.1.1   │ d49ae8cd │ plugins │       3 │       12 │     - │     6 │         
- 142 │ virtio                │ 3.0.0   │ a507d784 │ core    │       3 │        8 │     1 │     4 │         
- 143 │ virtio_types          │ 1.0.0   │ 7a70a44e │ core    │       - │        - │     2 │     - │         
- 144 │ vlib                  │ 1.0.0   │ 54818827 │ core    │       - │       18 │     2 │     9 │         
- 145 │ vmxnet3               │ 1.2.0   │ 609454ea │ plugins │       2 │        8 │     2 │     4 │         
- 146 │ vpe                   │ 1.7.0   │ bbfa7484 │ core    │       1 │        6 │     - │     3 │         
- 147 │ vpe_types             │ 1.0.0   │ 5f754a1c │ core    │       - │        - │     4 │     - │         
- 148 │ vrrp                  │ 1.1.1   │ 674aea12 │ plugins │       3 │       21 │     7 │    10 │         
- 149 │ vxlan                 │ 2.1.0   │ 95381587 │ plugins │       2 │       14 │     - │     7 │         
- 150 │ vxlan_gpe             │ 2.1.0   │ 3bc06278 │ plugins │       2 │       10 │     - │     5 │         
- 151 │ vxlan_gpe_ioam_export │ 1.0.0   │ 26bebf64 │ plugins │       1 │        2 │     - │     1 │         
- 152 │ wireguard             │ 1.4.0   │ 709f48a6 │ plugins │       2 │       21 │     4 │    10 │         
+ 110 │ selog                 │ 0.0.0   │ 58ce3561 │ plugins │       - │       10 │     - │     5 │         
+ 111 │ session               │ 4.0.3   │ 85f82b54 │ core    │       2 │       40 │     5 │    20 │         
+ 112 │ sfdp                  │ 1.1.0   │ 83088815 │ core    │       2 │       32 │     1 │    16 │         
+ 113 │ sfdp_types            │ 1.0.0   │ 7f073ce3 │ core    │       1 │        - │     8 │     - │         
+ 114 │ sflow                 │ 0.1.0   │ 273ad146 │ plugins │       1 │       24 │     - │    12 │         
+ 115 │ snort                 │ 1.1.0   │ 9826183c │ plugins │       2 │       41 │     2 │    17 │         
+ 116 │ span                  │ 2.0.0   │ 34ee02b  │ core    │       1 │        4 │     1 │     2 │         
+ 117 │ sr                    │ 2.1.0   │ 23e3f650 │ core    │       3 │       32 │     3 │    16 │         
+ 118 │ sr_mobile             │ 0.1.0   │ 2a93fd77 │ plugins │       5 │        4 │     - │     2 │         
+ 119 │ sr_mobile_types       │ 0.1.0   │ 7afa7d45 │ plugins │       - │        - │     1 │     - │         
+ 120 │ sr_mpls               │ 3.0.0   │ 156edb17 │ plugins │       3 │       10 │     - │     5 │         
+ 121 │ sr_pt                 │ 1.0.0   │ 1fddedad │ core    │       1 │        6 │     - │     3 │         
+ 122 │ sr_types              │ 1.0.0   │ 7955bd50 │ core    │       - │        - │     3 │     - │         
+ 123 │ stn                   │ 2.0.0   │ 9cfaef64 │ plugins │       2 │        4 │     - │     2 │         
+ 124 │ svs                   │ 1.0.0   │ 816cf275 │ plugins │       2 │       10 │     - │     5 │         
+ 125 │ syslog                │ 1.0.0   │ 5ad12a74 │ core    │       1 │        8 │     1 │     4 │         
+ 126 │ tapv2                 │ 4.0.0   │ c2f80dc7 │ plugins │       3 │        8 │     1 │     4 │         
+ 127 │ tcp                   │ 2.0.0   │ 93d07485 │ core    │       1 │        2 │     - │     1 │         
+ 128 │ tcp_check             │ 0.0.1   │ 23a387df │ plugins │       2 │        2 │     1 │     1 │         
+ 129 │ teib                  │ 1.0.0   │ 14ded985 │ core    │       2 │        4 │     1 │     2 │         
+ 130 │ tls_openssl           │ 2.0.0   │ 7386fbcd │ plugins │       - │        2 │     - │     1 │         
+ 131 │ tm                    │ 0.1.0   │ ec96e6f1 │ core    │       - │       26 │     - │    13 │         
+ 132 │ trace                 │ 1.0.0   │ 397cbf90 │ plugins │       - │        6 │     - │     3 │         
+ 133 │ tracedump             │ 0.2.0   │ 56abf80a │ plugins │       - │       17 │     1 │     8 │         
+ 134 │ tracenode             │ 0.1.0   │ dbc1eb27 │ plugins │       1 │        2 │     - │     1 │         
+ 135 │ tracepath             │ 0.0.1   │ a7af83d4 │ plugins │       - │        2 │     1 │     1 │         
+ 136 │ tunnel_types          │ 1.0.1   │ 882f6758 │ core    │       2 │        - │     4 │     - │         
+ 137 │ udp                   │ 1.1.0   │ 6804c5af │ core    │       1 │        8 │     3 │     4 │         
+ 138 │ udp_ping              │ 3.0.0   │ 16d961db │ plugins │       1 │        4 │     - │     2 │         
+ 139 │ urpf                  │ 1.0.0   │ 88759016 │ plugins │       3 │        6 │     1 │     3 │         
+ 140 │ vhost_user            │ 4.1.1   │ d49ae8cd │ plugins │       3 │       12 │     - │     6 │         
+ 141 │ virtio                │ 3.0.0   │ a507d784 │ core    │       3 │        8 │     1 │     4 │         
+ 142 │ virtio_types          │ 1.0.0   │ 7a70a44e │ core    │       - │        - │     2 │     - │         
+ 143 │ vlib                  │ 1.0.0   │ 54818827 │ core    │       - │       18 │     2 │     9 │         
+ 144 │ vmxnet3               │ 1.2.0   │ 609454ea │ plugins │       2 │        8 │     2 │     4 │         
+ 145 │ vpe                   │ 1.7.0   │ bbfa7484 │ core    │       1 │        6 │     - │     3 │         
+ 146 │ vpe_types             │ 1.0.0   │ 5f754a1c │ core    │       - │        - │     4 │     - │         
+ 147 │ vrrp                  │ 1.1.1   │ 674aea12 │ plugins │       3 │       21 │     7 │    10 │         
+ 148 │ vxlan                 │ 2.1.0   │ 95381587 │ plugins │       2 │       14 │     - │     7 │         
+ 149 │ vxlan_gpe             │ 2.1.0   │ 3bc06278 │ plugins │       2 │       10 │     - │     5 │         
+ 150 │ vxlan_gpe_ioam_export │ 1.0.0   │ 26bebf64 │ plugins │       1 │        2 │     - │     1 │         
+ 151 │ wireguard             │ 1.4.0   │ 709f48a6 │ plugins │       2 │       21 │     4 │    10 │         
 ```
 
 </details>
@@ -167,22 +166,22 @@
 
 ```
 Listing 63 differences:
- - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1741-g54e8d4f9c
- - [FilesCount] Total file count increased from 151 to 152
+ - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1761-gbb6eb6765
+ - [FileRemoved] File removed: sasc
  - [FileAdded] File added: ddos_filter
  bfd
  - [FileMoved] File moved from core/bfd.api.json to plugins/bfd.api.json
  ikev2
  - [FileCRC] File CRC changed from 0x934066d2 to 0x4cae8919
  - [FileContentsChanged] Number of Messages has increased from 60 to 68
- - [MessageAdded] Message added: ikev2_set_ike_sa_lifetime
- - [MessageAdded] Message added: ikev2_initiate_rekey_ike_sa_reply
- - [MessageAdded] Message added: ikev2_set_ike_sa_lifetime_reply
- - [MessageAdded] Message added: ikev2_set_local_cert
  - [MessageAdded] Message added: ikev2_initiate_rekey_ike_sa
- - [MessageAdded] Message added: ikev2_profile_set_auth_ca_reply
  - [MessageAdded] Message added: ikev2_set_local_cert_reply
+ - [MessageAdded] Message added: ikev2_set_ike_sa_lifetime_reply
  - [MessageAdded] Message added: ikev2_profile_set_auth_ca
+ - [MessageAdded] Message added: ikev2_set_local_cert
+ - [MessageAdded] Message added: ikev2_profile_set_auth_ca_reply
+ - [MessageAdded] Message added: ikev2_initiate_rekey_ike_sa_reply
+ - [MessageAdded] Message added: ikev2_set_ike_sa_lifetime
  lb
  - [FileVersion] File version changed from 1.2.0 to 1.3.0
  - [FileCRC] File CRC changed from 0xac602d7b to 0xee873468
@@ -197,10 +196,10 @@ Listing 63 differences:
  - [FileVersion] File version changed from 2.1.0 to 2.2.0
  - [FileCRC] File CRC changed from 0xb197c551 to 0xbb41061e
  - [FileContentsChanged] Number of Messages has increased from 28 to 32
- - [MessageAdded] Message added: get_api_msg_json
  - [MessageAdded] Message added: get_api_msg_list
- - [MessageAdded] Message added: get_api_msg_json_reply
+ - [MessageAdded] Message added: get_api_msg_json
  - [MessageAdded] Message added: get_api_msg_list_reply
+ - [MessageAdded] Message added: get_api_msg_json_reply
  npol
  - [FileCRC] File CRC changed from 0x4d281077 to 0x79451d1
  p2p_ethernet
@@ -216,21 +215,21 @@ Listing 63 differences:
  - [FileContentsChanged] Number of Messages has increased from 20 to 32
  - [FileContentsChanged] Number of Types has increased from 10 to 12
  - [FileContentsChanged] Number of Enums has increased from 9 to 10
- - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: replaced_by="sfdp_set_sp_node_v2"
- - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: deprecated
  - [MsgOptionAdded] Message sfdp_set_sp_node added option: deprecated
  - [MsgOptionAdded] Message sfdp_set_sp_node added option: replaced_by="sfdp_set_sp_node_v2"
- - [MessageAdded] Message added: sfdp_set_pre_filter
+ - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: replaced_by="sfdp_set_sp_node_v2"
+ - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: deprecated
+ - [MessageAdded] Message added: sfdp_kill_session_batch
+ - [MessageAdded] Message added: sfdp_set_sp_node_v2_reply
  - [MessageAdded] Message added: sfdp_pre_filter_details
  - [MessageAdded] Message added: sfdp_status
+ - [MessageAdded] Message added: sfdp_set_pre_filter_reply
+ - [MessageAdded] Message added: sfdp_get_pre_filter_reply
  - [MessageAdded] Message added: sfdp_kill_session_batch_reply
  - [MessageAdded] Message added: sfdp_get_pre_filter
  - [MessageAdded] Message added: sfdp_pre_filter_dump
- - [MessageAdded] Message added: sfdp_kill_session_batch
+ - [MessageAdded] Message added: sfdp_set_pre_filter
  - [MessageAdded] Message added: sfdp_status_reply
- - [MessageAdded] Message added: sfdp_set_sp_node_v2_reply
- - [MessageAdded] Message added: sfdp_get_pre_filter_reply
- - [MessageAdded] Message added: sfdp_set_pre_filter_reply
  - [MessageAdded] Message added: sfdp_set_sp_node_v2
  sfdp_types
  - [FileCRC] File CRC changed from 0x2cd47f8b to 0x7f073ce3
