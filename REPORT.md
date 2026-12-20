@@ -166,7 +166,7 @@
 
 ```
 Listing 63 differences:
- - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1761-gbb6eb6765
+ - [Version] Schema version is different: 26.10-release vs 27.02-rc0~1779-g4f1b8afe0
  - [FileRemoved] File removed: sasc
  - [FileAdded] File added: ddos_filter
  bfd
@@ -174,14 +174,14 @@ Listing 63 differences:
  ikev2
  - [FileCRC] File CRC changed from 0x934066d2 to 0x4cae8919
  - [FileContentsChanged] Number of Messages has increased from 60 to 68
+ - [MessageAdded] Message added: ikev2_set_ike_sa_lifetime
  - [MessageAdded] Message added: ikev2_initiate_rekey_ike_sa
- - [MessageAdded] Message added: ikev2_set_local_cert_reply
  - [MessageAdded] Message added: ikev2_set_ike_sa_lifetime_reply
- - [MessageAdded] Message added: ikev2_profile_set_auth_ca
- - [MessageAdded] Message added: ikev2_set_local_cert
  - [MessageAdded] Message added: ikev2_profile_set_auth_ca_reply
  - [MessageAdded] Message added: ikev2_initiate_rekey_ike_sa_reply
- - [MessageAdded] Message added: ikev2_set_ike_sa_lifetime
+ - [MessageAdded] Message added: ikev2_profile_set_auth_ca
+ - [MessageAdded] Message added: ikev2_set_local_cert
+ - [MessageAdded] Message added: ikev2_set_local_cert_reply
  lb
  - [FileVersion] File version changed from 1.2.0 to 1.3.0
  - [FileCRC] File CRC changed from 0xac602d7b to 0xee873468
@@ -197,8 +197,8 @@ Listing 63 differences:
  - [FileCRC] File CRC changed from 0xb197c551 to 0xbb41061e
  - [FileContentsChanged] Number of Messages has increased from 28 to 32
  - [MessageAdded] Message added: get_api_msg_list
- - [MessageAdded] Message added: get_api_msg_json
  - [MessageAdded] Message added: get_api_msg_list_reply
+ - [MessageAdded] Message added: get_api_msg_json
  - [MessageAdded] Message added: get_api_msg_json_reply
  npol
  - [FileCRC] File CRC changed from 0x4d281077 to 0x79451d1
@@ -215,22 +215,22 @@ Listing 63 differences:
  - [FileContentsChanged] Number of Messages has increased from 20 to 32
  - [FileContentsChanged] Number of Types has increased from 10 to 12
  - [FileContentsChanged] Number of Enums has increased from 9 to 10
- - [MsgOptionAdded] Message sfdp_set_sp_node added option: deprecated
- - [MsgOptionAdded] Message sfdp_set_sp_node added option: replaced_by="sfdp_set_sp_node_v2"
  - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: replaced_by="sfdp_set_sp_node_v2"
  - [MsgOptionAdded] Message sfdp_set_sp_node_reply added option: deprecated
- - [MessageAdded] Message added: sfdp_kill_session_batch
- - [MessageAdded] Message added: sfdp_set_sp_node_v2_reply
+ - [MsgOptionAdded] Message sfdp_set_sp_node added option: replaced_by="sfdp_set_sp_node_v2"
+ - [MsgOptionAdded] Message sfdp_set_sp_node added option: deprecated
  - [MessageAdded] Message added: sfdp_pre_filter_details
  - [MessageAdded] Message added: sfdp_status
- - [MessageAdded] Message added: sfdp_set_pre_filter_reply
- - [MessageAdded] Message added: sfdp_get_pre_filter_reply
- - [MessageAdded] Message added: sfdp_kill_session_batch_reply
- - [MessageAdded] Message added: sfdp_get_pre_filter
  - [MessageAdded] Message added: sfdp_pre_filter_dump
- - [MessageAdded] Message added: sfdp_set_pre_filter
- - [MessageAdded] Message added: sfdp_status_reply
+ - [MessageAdded] Message added: sfdp_kill_session_batch
  - [MessageAdded] Message added: sfdp_set_sp_node_v2
+ - [MessageAdded] Message added: sfdp_set_sp_node_v2_reply
+ - [MessageAdded] Message added: sfdp_get_pre_filter
+ - [MessageAdded] Message added: sfdp_set_pre_filter
+ - [MessageAdded] Message added: sfdp_get_pre_filter_reply
+ - [MessageAdded] Message added: sfdp_set_pre_filter_reply
+ - [MessageAdded] Message added: sfdp_kill_session_batch_reply
+ - [MessageAdded] Message added: sfdp_status_reply
  sfdp_types
  - [FileCRC] File CRC changed from 0x2cd47f8b to 0x7f073ce3
  - [FileContentsChanged] Number of Types has increased from 10 to 11
